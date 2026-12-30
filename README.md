@@ -55,12 +55,12 @@ Already existing alternatives like MPU-6050 don't do a good job in reading data 
 |:------------:|:----------:|:-----------:|
 |![](/Images/Routing.png)|![](/Images/TOP.png) | ![](/Images/Bottom.png)|
 
-# Enclosure
+# Enclosure  
+The link to the onshape is [here](https://cad.onshape.com/documents/016043596bdc735dec9ec9fc/w/fe52ec90bab9d5e7031202f6/e/6d74f60c9a5ad934c33dda10)
 
 |Layout|Exploded View|Isometric View|
 |:----:|:------------:|:------------:|
 |![](/Images/Layout.png)|![](/Images/ExplodedView.png)|![](/Images/Isometric.png)|
-
 
 # Dependencies 
 - Sensor Fusion AHRS algorithm from Xiotechnologies [Link Here](https://github.com/xioTechnologies/Fusion)

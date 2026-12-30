@@ -205,11 +205,11 @@ The PCB in Lion Circuits (from the generated gerber.zip)
 ![](https://fabricate.hackclub-assets.com/dcd65974babd4059beea65999bd9fa0a44f655c6527f47133606fcc56016c810/image-png/LionCircuits-top-2D%20%281%29.png)
 
 The BOM  
-![](https://fabricate.hackclub-assets.com/bf13559448e645ecc77046a64554f82aef51cd67d4d6d812ab963bc039600187/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/bf13559448e645ecc77046a64554f82aef51cd67d4d6d812ab963bc039600187/image-png/image.png)  
 
-**Total time spent: 2h**
-
-# Final notes 
 Final me here, I just wanted to clairfy some things you might have been confused about while reading the journal  
 
 I initially wanted to make a fluid simulator as a beginner project(then move onto motion tracker) that uses an OLED screen to show the fluid depending on the orientation along a single plane, this would be quite simple as all I needed to do was check if the plane we are in and gravity are perpendicular if yes then make sure surface is normal toward the direction of gravity. As I kept learning I realized that simple motion capture devices aren't that hard to make and I decided to completely pivot from fluid simulator to motion tracker that is why you would see the addition and removal of certain components. Overall, I am very happy with how this turned out to be and I learn quite on lot while making this PCB (Also raging while reading datasheets and realizing you got wiring completely wrong).
+
+**Total time spent: 2h**
+
