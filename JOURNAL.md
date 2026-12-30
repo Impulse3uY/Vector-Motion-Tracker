@@ -1,6 +1,6 @@
 ---
 title: "Vector - Motion Tracker "
-github: ""
+github: "https://github.com/Impulse3uY/Vector-Motion-Tracker.git"
 description: "It is a custom PCB with an IMU and Magnetometer embedded into it which can help us calculate the absolute orientation of the body. The data can then be sent via WIfi or USB to external devices which allows us to make cool stuff like steering wheel for car simulator, Flight controller for drones etc..."
 created_at: "2026-10-17"
 total_time: "22h 42m"
