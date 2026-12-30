@@ -1,0 +1,34 @@
+Item,Component name,Value,Quantity,LCSC PART#,Link,Amount INR(incl GST),Amount USD,Shipping
+1,ESP32 S3,NA,1,C2913201,https://lcscindia.com/part/C2913201,855.65,9.41215,50 (lcsc india)
+2,IMU,NA,2,C967633,https://lcscindia.com/part/C967633,437.85,4.81635,57.72 (AKT)
+3,USB-C receptacle,NA,1 (min size 20),C2765186,https://lcscindia.com/part/C2765186,244.17,2.68587,159 (Lion circuits)
+4,Voltage regulator,NA,1 (min size 5),C51118,https://lcscindia.com/part/C51118,128.11,1.40921,70.8(only screws)
+5,Magnetometer,NA,2,C919695,https://lcscindia.com/part/C919695,1903.3,20.9363,Total :337.52INR
+6,TP4056 (BMS),NA,1 (min size 5),C725790,https://lcscindia.com/part/C725790,64.26,0.70686,
+7,Tactile Switches,NA,2 (min size 10),C55200589,https://lcscindia.com/part/C55200589,89.21,0.98131,
+8,Resistors,1.2K,1 (min size 100),C2933293,https://lcscindia.com/part/C2933293,44.6,0.4906,
+9,Resistors,1M,2 (min size 100),C2933280,https://lcscindia.com/part/C2933280,41.3,0.4543,
+10,Resistors,4.7K,4 (min size 100),C2907264,https://lcscindia.com/part/C2907264,38,0.418,
+11,Resistors,10K,8(min size 100),C2930231,https://lcscindia.com/part/C2930231,33.04,0.36344,
+12,Resistors,5.1K,2 (min size 100),C2930296,https://lcscindia.com/part/C2930296,33.04,0.36344,
+13,P-MOSFET,NA,1( min size 20),C347476,https://lcscindia.com/part/C347476,106.39,1.17029,
+14,Schottky Diode,NA,1 (min size 20),C8678,https://lcscindia.com/part/C8678,114.65,1.26115,
+15,LED,NA,1 (min size 20),C965845,https://lcscindia.com/part/C965845,120.6,1.3266,
+16,Capacitors,220nF,1 (min size 20),C152875,https://lcscindia.com/part/C152875,85.24,0.93764,
+17,Capacitors,10uF,4(min size 20),C17024,https://lcscindia.com/part/C17024,46.59,0.51249,
+18,Capacitors,1uF,5(min size 20),C879294,https://lcscindia.com/part/C879294,46.92,0.51612,
+19,Capacitors,100nF,6(min size 100),C5137467,https://lcscindia.com/part/C5137467,67.73,0.74503,
+20,Capacitors,22uF,1(min size 10),C5674,https://lcscindia.com/part/C5674,34.03,0.37433,
+21,LiPo Battery (INR18650),3.7V,1,NA,https://robu.in/product/samsung-inr18650-25r-2500mah-li-ion-battery/,559 (already own),6.149,
+22,M2 Screws,NA,20,NA,https://onlyscrews.in/products/m2-x-10mm-hex-allen-socket-head-ss-304-screw-dia-2mm-length-10mm?variant=51656108441913,61.36,0.67496,
+23,M2 insert,NA,20,NA,https://onlyscrews.in/products/m2-x-5mm-brass-threaded-inserts-dia-2mm-length-5mm?variant=50967226122553,47.2,0.5192,
+24,Allen Key,NA,1,NA,Allen Key – OnlyScrews,6.844,0.075284,
+25,Mechanic ISM3 Solder paste,NA,1,NA,https://akinfotools.com/product/details/mechanic-ism3-3ml-ppd-paste,179,1.969,
+26,MECHANIC DR38 138°C REWORK SOLDER PASTE,NA,1,NA,MECHANIC DR38 138°C REWORK SOLDER PASTE · Akinfo Tools,329,3.619,
+27,Mechanic UV-559  Solder Flux,NA,1,NA,https://akinfotools.com/product/details/mechanic-uv-559-20cc-lead-free-no-clean-solder-flux,198,2.178,
+28,PCB,NA,5,NA,,881,9.691,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,TOTAL,6237.08INR,$68.60,
+GRAND TOTAL (INCL GST & SHIPPING),,,,,,6574.6INR,$72.32,

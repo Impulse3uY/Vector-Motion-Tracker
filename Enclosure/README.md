@@ -1,0 +1,2 @@
+The entirety of the enclosure was made using Onshape. The step files of the enclosure and assembly were exported from onshape. Check "Part Studio 1" for all the parts in the given onshape link. Since the PCB runs on 1S LiPo a cavity was made in the BatteryCap to accomodate for the wires.   
+The link to the onshape is [here](https://cad.onshape.com/documents/016043596bdc735dec9ec9fc/w/fe52ec90bab9d5e7031202f6/e/6d74f60c9a5ad934c33dda10)
